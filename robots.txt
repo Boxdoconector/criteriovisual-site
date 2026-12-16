@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://criteriovisual.com.br/sitemap.xml

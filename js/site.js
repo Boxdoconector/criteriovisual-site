@@ -2,7 +2,7 @@
 
 // Número do WhatsApp: só dígitos, com DDI e DDD. Ex.: '5548999999999'.
 // Enquanto estiver vazio, os botões mostram o aviso de "em breve".
-const WHATSAPP = '';
+const WHATSAPP = '5548935011700';
 
 const $ = (s, e = document) => e.querySelector(s);
 const $$ = (s, e = document) => [...e.querySelectorAll(s)];
